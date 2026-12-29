@@ -1,0 +1,3 @@
+﻿This folder only holds HexSetup.exe (downloaded today, Dec 28).
+It is NOT in the delete folder because I wasn't sure if you still needed to run it.
+If you already installed it (or don't want it), you can delete this folder too.
